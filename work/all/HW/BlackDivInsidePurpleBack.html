@@ -1,0 +1,100 @@
+<html>
+    <head>
+        <title>3rd</title>
+        <style>
+            body{
+                background-image: linear-gradient(to bottom left,rgb(0, 0, 0),rgb(249, 4, 249));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .div2{
+                background-color: black;
+                width: 550px;
+                height: 600px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction:column;
+                color: aliceblue;
+            }
+            #div1{
+                display: flex;
+                width: 100%;
+                align-items: center;
+                justify-content: space-evenly;
+                flex-direction:row;
+            }
+            .innerdiv{
+                display: flex;
+                flex-direction: column;
+            }
+            
+            .input2{
+                border-radius:15px;
+                width: 220px;
+                height: 60px;
+                margin-top:10px;
+
+            }
+            .input1{
+                width: 470px;
+                height: 60px;
+                border-radius:15px;
+                margin-top:10px;
+
+            }
+            button{
+                background-color: violet;
+                width: 200;
+                height: 50px;
+                border:none;
+                color: aliceblue;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 20;
+                border-radius: 15px;
+            }
+            textarea{
+                border-radius: 15px;
+                height: 170px;
+                width: 470px;
+                margin-top: 20px;
+                margin-bottom: 20px;
+
+            }
+            h1{
+                color: aliceblue;
+                align-items: center;
+            }
+            .firstname{
+                width: 100%;
+                text-align: left;
+                margin-left: 75px;
+
+            }
+            
+            
+            
+        </style>
+    </head>
+    <body>
+        <div class="div2">
+            <h1>Contact Us</h1>
+            
+            <div class="firstname"><label>Full Name:</label></div>
+            <div id="div1">
+                <div class="innerdiv">
+                    <input type="text" class="input2">
+                    <label class="label2">First</label>
+                </div>
+                <div class="innerdiv">
+                    <input type="text" class="input2">
+                    <label>Last</label>
+                </div>
+            </div>
+            <input type="email" class="input1">
+            <textarea></textarea>
+            <button value="Submit">Submit</button><br>
+        </div>
+    </body>
+</html>

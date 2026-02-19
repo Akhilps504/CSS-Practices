@@ -1,0 +1,161 @@
+<html>
+    <head>
+        <title>3rd</title>
+        <style>
+            caption
+            {
+                font-size: large;
+                font-weight: bold;
+            }
+            .table1
+            {
+                width: 90%;
+                height: 90%;
+                border: solid 2px black;
+                align-items: center;
+                margin-left: 5%;
+                margin-top: 2%;
+            }
+            
+            th
+            {
+                text-align: center;
+                border: 2px solid black;
+            }
+            td
+            {
+                text-align: center;
+                border: 2px solid black;
+            }
+
+            .table2
+            {
+                background-color: yellow;
+                border-collapse: separate;
+                width: 100%;
+                height: 100%;
+                border-spacing: 10px;
+
+
+            }
+            
+
+            .table2Th
+            {
+                border-collapse: separate;
+                border:2px solid black; 
+                width: 30%;
+                height: 30%;
+            } 
+            .table2Th2
+            {
+                border-collapse: separate;
+                border:2px solid black; 
+                width: 70%;
+                height: 30%;
+            } 
+
+            .table2Td
+            {
+                border: 2px solid black;
+                
+                
+            }
+
+            .table2Tr
+            {
+                background-color: rgb(4, 18, 128);
+                border: 2px solid black;
+                text-align: center;
+            }
+
+            .table2Tr2
+            {
+                background-color: green;
+                border: 2px solid black;
+            }
+
+
+            .table3
+            {
+                border: 2px solid black;
+                background-color: pink;
+                width: 95%;
+                height: 95%;
+                align-items: center;
+                border-spacing: 10px;
+                margin-left: 2%;
+                margin-top: 2%;
+                margin-bottom: 2%;
+
+
+            }
+            .table3Th
+            {
+                border-collapse: separate;
+                border:2px solid black; 
+                width: 50%;
+                height: 50%;
+            }
+
+            .table3Td
+            {
+                border: 2px solid black;
+                background-color: lightskyblue;
+                text-align: center;
+                width: 50%;
+                height: 50%;
+            }
+
+            .table3Td2
+            {
+                border: 2px solid black;
+                background-color: red;
+                text-align: center;
+                width: 50%;
+                height: 50%;
+            }
+        </style>
+    </head>
+    <body>
+        <table class="table1" >
+            <caption>Caption-Nested Table</caption>
+            <tr>
+                <th>Column1</th>
+                <th>Column2</th>
+            </tr>
+            <tr>
+                <td colspan="2">Colspan column</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Rowspan Cell1</td>
+                <td>Cell2</td>
+            </tr>
+            <tr>
+                <td>
+                    <table class="table2" >
+                        <tr>
+                            <th class="table2Th">Inner Column<br>Heading1 </th>
+                            <th class="table2Th2">Inner Column Heading2</th>
+                        </tr>
+                        <tr>
+                            <td class="table2Tr">Inner Column Cell1</td>
+                            <td class="table2Tr2">
+                                <table class="table3">
+                                    <tr>
+                                        <th class="table3Th">Inner Most Column<br>Heading1 </th>
+                                        <th class="table3Th">Inner Most Column Heading2</th>
+                                    </tr>
+                                    <tr>
+                                        <td class="table3Td">Inner most Data Cell1</td>
+                                        <td class="table3Td2">Inner Most Data Cell2</td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+</html>
